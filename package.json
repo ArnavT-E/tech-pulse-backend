@@ -1,14 +1,21 @@
 {
   "name": "practice",
   "version": "1.0.0",
-  "description": "My full website with frontend and backend",
+  "description": "Full website with frontend and backend",
   "main": "node.js",
+  "type": "module",
   "scripts": {
     "start": "node node.js"
   },
   "author": "Arnav",
   "license": "ISC",
   "dependencies": {
-    "express": "^4.18.2"
+    "express": "^4.18.2",
+    "node-fetch": "^3.4.0"
   }
 }
+
+}
+
+  }
+
