@@ -1,0 +1,14 @@
+{
+  "name": "practice",
+  "version": "1.0.0",
+  "description": "My full website with frontend and backend",
+  "main": "node.js",
+  "scripts": {
+    "start": "node node.js"
+  },
+  "author": "Arnav",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
